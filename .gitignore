@@ -1,0 +1,43 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Godot-specific
+.import/
+.export/
+.godot/
+
+# Imported assets
+*.import
+
+# User-specific settings
+.editor_settings-3.tres
+.editor_settings-4.tres
+.editor_settings.tres
+
+# Exported binaries
+*.exe
+*.app
+*.apk
+*.aab
+*.x86_64
+*.pck
+*.zip
+*.tar.gz
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build system / temporary files
+*.log
+*.tmp
+*.bak
+*.old
+*.swp
+*.swo
+
+# VSCode / JetBrains / other IDEs
+.vscode/
+.idea/

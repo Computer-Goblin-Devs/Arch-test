@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://f8pt3syqafsd"]
+
+[ext_resource type="Texture2D" uid="uid://bx6f7k0td6sox" path="res://Models/Buildings/Grass_col.JPG" id="1_llku6"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_njov2"]
+albedo_texture = ExtResource("1_llku6")
+uv1_scale = Vector3(20, 20, 20)
+
+[node name="Ground" type="CSGBox3D"]
+transform = Transform3D(84.8, 0, 0, 0, 0, 0, 0, 0, 26.416, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_njov2")
