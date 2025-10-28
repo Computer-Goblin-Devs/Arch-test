@@ -7,14 +7,20 @@
 
 [node name="Node3D" type="Node3D" node_paths=PackedStringArray("point_a", "point_b")]
 script = ExtResource("1_1ifm0")
+enable = null
 point_a = NodePath("SubBlock17/Row3/Large Building8/StartMeasureALL")
 point_b = NodePath("SubBlock18/Row/Large Building8/EndMeasureALL")
+color = null
+show_distance = null
 
 [node name="SubBlock" type="Node3D" parent="." node_paths=PackedStringArray("point_a", "point_b")]
 transform = Transform3D(-1, 0, 8.74228e-08, 0, 1, 0, -8.74228e-08, 0, -1, -4.56739, 0, 10.2455)
 script = ExtResource("1_1ifm0")
+enable = null
 point_a = NodePath("SubBlockCenter")
 point_b = NodePath("../SubBlock2/SubBlock2Center")
+color = null
+show_distance = null
 
 [node name="Row" type="Node3D" parent="SubBlock"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.48885, 0, 1.4809)
@@ -1903,8 +1909,11 @@ skeleton = NodePath("../../..")
 [node name="StartPos" type="Node3D" parent="Carril2" node_paths=PackedStringArray("point_a", "point_b")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.367525, 0, -4.84256)
 script = ExtResource("1_1ifm0")
+enable = null
 point_a = NodePath(".")
 point_b = NodePath("../EndPos")
+color = null
+show_distance = null
 
 [node name="EndPos" type="Node3D" parent="Carril2"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.553697, 0, -4.84256)
@@ -1966,7 +1975,10 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.964447, 0, 0)
 [node name="Ground" parent="." node_paths=PackedStringArray("point_a", "point_b") instance=ExtResource("4_66di2")]
 transform = Transform3D(105, 0, 0, 0, 0, 0, 0, 0, 40.416, 0, 0, 0)
 script = ExtResource("1_1ifm0")
+enable = null
 point_a = NodePath("../SubBlock18/Row/Large Building8/EndMeasureALL")
 point_b = NodePath("../SubBlock12/Row/Large Building9/EndMeasureALLW")
+color = null
+show_distance = null
 
 [node name="Block" type="Node3D" parent="."]
